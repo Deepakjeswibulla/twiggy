@@ -1,4 +1,4 @@
-export const API_BASE = process.env.NEXT_PUBLIC_API_URL || "/backend";
+export const API_BASE = process.env.NEXT_PUBLIC_API_URL || "/api";
 
 export type Diet = "veg" | "jain" | "eggetarian" | "nonveg";
 
