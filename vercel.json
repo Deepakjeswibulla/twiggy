@@ -19,13 +19,13 @@
       }
     },
     {
-      "source": "/mcp",
+      "source": "/health",
       "destination": {
         "service": "backend"
       }
     },
     {
-      "source": "/health",
+      "source": "/mcp",
       "destination": {
         "service": "backend"
       }
