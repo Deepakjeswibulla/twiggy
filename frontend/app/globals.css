@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-stone-50 text-stone-900 antialiased;
+}
+
+.card {
+  @apply rounded-2xl border border-stone-200 bg-white shadow-sm;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-primary {
+  @apply btn bg-brand-600 text-white hover:bg-brand-700;
+}
+
+.btn-secondary {
+  @apply btn border border-stone-300 bg-white text-stone-700 hover:bg-stone-100;
+}
+
+.input {
+  @apply w-full rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100;
+}
+
+.chip {
+  @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium;
+}
+
+.veg-dot {
+  @apply inline-block h-3 w-3 rounded-sm border-2 border-green-600;
+}
+.veg-dot::after {
+  content: "";
+  @apply block h-1.5 w-1.5 rounded-full bg-green-600;
+  margin: 1px;
+}
+.nonveg-dot {
+  @apply inline-block h-3 w-3 rounded-sm border-2 border-red-600;
+}
+.nonveg-dot::after {
+  content: "";
+  @apply block h-1.5 w-1.5 rounded-full bg-red-600;
+  margin: 1px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-fade-up {
+  animation: fadeUp 0.18s ease-out;
+}

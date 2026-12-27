@@ -1,0 +1,3 @@
+-r requirements.txt
+# Browser tests (tests/test_ui_workspace.py). They also need a built frontend and a Chromium binary.
+playwright>=1.49
